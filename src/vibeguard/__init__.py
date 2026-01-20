@@ -4,9 +4,9 @@ from .config import Action, RuleConfig, VibeguardConfig
 from .rules import Rule, Violation
 
 __all__ = [
-    "Action",
-    "Rule",
-    "RuleConfig",
-    "VibeguardConfig",
-    "Violation",
+    'Action',
+    'Rule',
+    'RuleConfig',
+    'VibeguardConfig',
+    'Violation',
 ]

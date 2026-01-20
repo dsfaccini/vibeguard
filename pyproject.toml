@@ -15,6 +15,32 @@ dependencies = [
 [project.scripts]
 vibeguard = "vibeguard.guardian:main"
 
+[dependency-groups]
+lint = ["ruff>=0.9", "pyright>=1.1"]
+
 [build-system]
 requires = ["uv_build>=0.9.18,<0.10.0"]
 build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+extend-select = ["Q", "RUF100", "C90", "UP", "I"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 15
+
+[tool.ruff.lint.flake8-quotes]
+inline-quotes = "single"
+
+[tool.ruff.format]
+quote-style = "single"
+
+[tool.pyright]
+pythonVersion = "3.13"
+typeCheckingMode = "strict"
+include = ["src/vibeguard"]
+reportMissingTypeStubs = false
+reportUnnecessaryTypeIgnoreComment = true
