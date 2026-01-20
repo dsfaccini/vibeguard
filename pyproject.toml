@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "David Sanchez", email = "64162682+dsfaccini@users.noreply.github.com" }
 ]
-requires-python = ">=3.13"
+requires-python = ">=3.10"
 dependencies = [
     "pydantic>=2.12.5",
     "pydantic-ai>=1.39.1",
@@ -24,7 +24,7 @@ build-backend = "uv_build"
 
 [tool.ruff]
 line-length = 120
-target-version = "py313"
+target-version = "py310"
 
 [tool.ruff.lint]
 extend-select = ["Q", "RUF100", "C90", "UP", "I"]
@@ -39,7 +39,7 @@ inline-quotes = "single"
 quote-style = "single"
 
 [tool.pyright]
-pythonVersion = "3.13"
+pythonVersion = "3.10"
 typeCheckingMode = "strict"
 include = ["src/vibeguard"]
 reportMissingTypeStubs = false
